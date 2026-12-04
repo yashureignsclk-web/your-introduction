@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1849 >>
+stream
+BT
+/F2 20 Tf
+1 0 0 1 54 750 Tm
+(Yashavantha V) Tj
+/F1 11 Tf
+1 0 0 1 54 723 Tm
+(B.Tech Computer Science \(AI & ML\) Student | Aspiring Software & AI Developer) Tj
+/F1 10 Tf
+1 0 0 1 54 705 Tm
+(Bengaluru, Karnataka, India | yashureignsclk@gmail.com | github.com/yashureignsclk-web) Tj
+/F2 12 Tf
+1 0 0 1 54 676 Tm
+(EDUCATION) Tj
+/F2 10.5 Tf
+1 0 0 1 54 657 Tm
+(B.Tech in Computer Science & Engineering \(Artificial Intelligence & Machine Learning\)) Tj
+/F1 10 Tf
+1 0 0 1 54 639.5 Tm
+(REVA University, Bengaluru \(2025 - 2029\)) Tj
+/F1 10 Tf
+1 0 0 1 54 622.5 Tm
+(Relevant Coursework: Data Structures, Web Development, Python Programming,) Tj
+/F1 10 Tf
+1 0 0 1 54 605.5 Tm
+(Artificial Intelligence, Database Management Systems) Tj
+/F2 12 Tf
+1 0 0 1 54 576.5 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 557.5 Tm
+(Programming Languages: Python, JavaScript, TypeScript, SQL, HTML5, CSS3) Tj
+/F1 10 Tf
+1 0 0 1 54 540.5 Tm
+(Frameworks & Libraries: React, Tailwind CSS, Vite) Tj
+/F1 10 Tf
+1 0 0 1 54 523.5 Tm
+(Tools & Platforms: Git, GitHub, Google AI Studio, Google Antigravity, Supabase, Vercel) Tj
+/F2 12 Tf
+1 0 0 1 54 494.5 Tm
+(PROJECTS) Tj
+/F2 10.5 Tf
+1 0 0 1 54 475.5 Tm
+(Serene Focus - To-Do List Web Application) Tj
+/F1 10 Tf
+1 0 0 1 54 458 Tm
+(Tech Stack: React, TypeScript, Tailwind CSS, Supabase) Tj
+/F1 10 Tf
+1 0 0 1 54 441 Tm
+(- Built a full-stack task management app with task tracking, nested subtasks,) Tj
+/F1 10 Tf
+1 0 0 1 54 424 Tm
+(  priority tags, and completion progress indicators.) Tj
+/F1 10 Tf
+1 0 0 1 54 407 Tm
+(- Repository: https://github.com/yashureignsclk-web/TO-DO-LIST) Tj
+/F2 12 Tf
+1 0 0 1 54 378 Tm
+(SUMMARY) Tj
+/F1 10 Tf
+1 0 0 1 54 359 Tm
+(Aspiring Software & AI Developer passionate about building clean, accessible) Tj
+/F1 10 Tf
+1 0 0 1 54 342 Tm
+(full-stack web applications and practical AI-powered developer tools.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002152 00000 n 
+0000002222 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2297
+%%EOF
